@@ -1,0 +1,22 @@
+{
+    "hero": {
+        "subtitle": "位于萨拉曼卡市中心的正宗中国美食",
+        "cta": "查看菜单"
+    },
+    "menu": {
+        "title": "我们的菜单",
+        "description": "探索我们用新鲜食材和正宗香料制作的传统菜肴。",
+        "add": "添加"
+    },
+    "cart": {
+        "title": "您的订单",
+        "empty": "购物车是空的",
+        "checkout": "通过 WhatsApp 订购"
+    },
+    "reviews": {
+        "title": "客户评价"
+    },
+    "location": {
+        "title": "访问我们"
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "hero": {
+        "subtitle": "Auténtica cocina china en el corazón de Salamanca",
+        "cta": "Ver Menú"
+    },
+    "menu": {
+        "title": "Nuestra Carta",
+        "description": "Descubre nuestros platos tradicionales elaborados con ingredientes frescos y especias auténticas.",
+        "add": "Añadir"
+    },
+    "cart": {
+        "title": "Tu Pedido",
+        "empty": "El carrito está vacío",
+        "checkout": "Pedir por WhatsApp"
+    },
+    "reviews": {
+        "title": "Lo que dicen nuestros clientes"
+    },
+    "location": {
+        "title": "Visítanos"
+    }
+}

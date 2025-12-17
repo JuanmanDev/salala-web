@@ -1,0 +1,327 @@
+[
+    {
+        "slug": "rice-pasta",
+        "name": {
+            "es": "Arroz y Pastas",
+            "zh": "主食"
+        },
+        "items": [
+            {
+                "zh": "杂酱面",
+                "es": "Fideo con salsa mezclada",
+                "price": 6.95
+            },
+            {
+                "zh": "肉臊汤面",
+                "es": "Fideo con sopa de cerdo picado",
+                "price": 6.95
+            },
+            {
+                "zh": "牛肉炒饭",
+                "es": "Arroz frito con ternera",
+                "price": 7.25
+            },
+            {
+                "zh": "鸡肉炒饭",
+                "es": "Arroz frito con pollo",
+                "price": 6.95
+            },
+            {
+                "zh": "芽菜肉臊炒饭",
+                "es": "Arroz frito con cerdo picado y mostaza",
+                "price": 6.95
+            },
+            {
+                "zh": "白米饭",
+                "es": "Arroz blanco",
+                "price": 1.50
+            },
+            {
+                "zh": "麻婆豆腐盖饭",
+                "es": "Arroz con Mapo Tofu",
+                "price": 8.50
+            },
+            {
+                "zh": "回锅肉盖饭",
+                "es": "Arroz con panceta de doble cocción",
+                "price": 8.95
+            },
+            {
+                "zh": "青椒肉丝盖饭",
+                "es": "Arroz con tiras de cerdo con pimiento verde",
+                "price": 8.95
+            },
+            {
+                "zh": "卤肉饭",
+                "es": "Arroz con cerdo estofado",
+                "price": 8.50
+            },
+            {
+                "zh": "鱼香肉丝盖饭",
+                "es": "Arroz con tiras de cerdo Sabor a YuXiang",
+                "price": 8.50
+            },
+            {
+                "zh": "酸辣鸡胗盖饭",
+                "es": "Arroz con molleja agripicante",
+                "price": 8.50
+            },
+            {
+                "zh": "清汤/红油馄饨",
+                "es": "Sopa de Wantón - picante/sin picante",
+                "price": 6.95
+            }
+        ]
+    },
+    {
+        "slug": "vegetables",
+        "name": {
+            "es": "Verduras",
+            "zh": "素菜"
+        },
+        "items": [
+            {
+                "zh": "番茄炒蛋",
+                "es": "Tomate con huevos revueltos",
+                "price": 6.50
+            },
+            {
+                "zh": "包菜炒粉丝",
+                "es": "Repollo salteado con fideos de arroz",
+                "price": 6.50
+            },
+            {
+                "zh": "狼牙土豆",
+                "es": "Patatas fritas estilo Sichuan",
+                "price": 6.50
+            },
+            {
+                "zh": "干锅包菜",
+                "es": "Repollo estilo Wok",
+                "price": 6.80
+            },
+            {
+                "zh": "青椒炒香干",
+                "es": "Pimiento salteado con tofu seco",
+                "price": 6.80
+            },
+            {
+                "zh": "清炒玉米",
+                "es": "Salteado de maíz",
+                "price": 7.50
+            },
+            {
+                "zh": "炒土豆丝",
+                "es": "Patatas ralladas salteadas",
+                "price": 6.50
+            },
+            {
+                "zh": "黄瓜炒鸡蛋",
+                "es": "Salteado de pepino con huevo",
+                "price": 6.50
+            },
+            {
+                "zh": "清炒时蔬",
+                "es": "Verduras de temporada salteadas",
+                "price": 7.00
+            },
+            {
+                "zh": "麻婆豆腐",
+                "es": "Mapo Tofu",
+                "price": 7.50
+            }
+        ]
+    },
+    {
+        "slug": "starters",
+        "name": {
+            "es": "Entrantes y Platos Fríos",
+            "zh": "凉菜"
+        },
+        "items": [
+            {
+                "zh": "四川泡菜",
+                "es": "Kimchi estilo Sichuan",
+                "price": 4.50
+            },
+            {
+                "zh": "拍黄瓜",
+                "es": "Ensalada de pepino",
+                "price": 5.00
+            },
+            {
+                "zh": "凉拌土豆丝",
+                "es": "Ensalada de patata",
+                "price": 5.00
+            },
+            {
+                "zh": "凉拌豆芽",
+                "es": "Ensalada de brotes de soja",
+                "price": 5.95
+            },
+            {
+                "zh": "蒜泥菠菜",
+                "es": "Ensalada de espinacas",
+                "price": 5.95
+            },
+            {
+                "zh": "拌三丝",
+                "es": "Ensalada mixta",
+                "price": 6.00
+            },
+            {
+                "zh": "口水鸡",
+                "es": "Ensalada de pollo estilo Sichuan",
+                "price": 7.25
+            }
+        ]
+    },
+    {
+        "slug": "meats",
+        "name": {
+            "es": "Carnes",
+            "zh": "肉菜"
+        },
+        "items": [
+            {
+                "zh": "宫保鸡丁",
+                "es": "Gongbao Pollo",
+                "price": 7.95
+            },
+            {
+                "zh": "酸辣鸡胗",
+                "es": "Molleja agripicante",
+                "price": 7.95
+            },
+            {
+                "zh": "北京烤鸭(半只)",
+                "es": "Medio pato de Pekin - Reserva",
+                "price": 16.00
+            },
+            {
+                "zh": "蒜苔炒肉",
+                "es": "Cerdo salteado con ajetes chinos",
+                "price": 8.95
+            },
+            {
+                "zh": "回锅肉",
+                "es": "Panceta en doble cocción",
+                "price": 8.50
+            },
+            {
+                "zh": "泡椒牛肉",
+                "es": "Ternera con pimientos encurtidos",
+                "price": 9.95
+            },
+            {
+                "zh": "黑椒牛柳",
+                "es": "Ternera con salsa de pimienta negra",
+                "price": 9.95
+            },
+            {
+                "zh": "蔥爆牛肉",
+                "es": "Ternera salteada con puerro",
+                "price": 9.95
+            },
+            {
+                "zh": "千锅排骨",
+                "es": "Costilla de cerdo estilo Wok",
+                "price": 10.95
+            },
+            {
+                "zh": "鱼香肉丝",
+                "es": "Lomo de cerdo con sabor a YuXiang",
+                "price": 7.95
+            },
+            {
+                "zh": "青花椒鸡",
+                "es": "Pollo con pimiento verde",
+                "price": 8.25
+            },
+            {
+                "zh": "辣子鸡",
+                "es": "Pollo picante",
+                "price": 10.95
+            },
+            {
+                "zh": "烧椒豆花牛肉",
+                "es": "Ternera con pimiento asado y Tofu",
+                "price": 15.95
+            },
+            {
+                "zh": "麻辣萝卜牛肉丝",
+                "es": "Tiras de Ternera con nabo",
+                "price": 14.95
+            },
+            {
+                "zh": "水煮牛肉/猪肉",
+                "es": "Ternera/Cerdo estilo Sichuan Picante",
+                "price": 13.95
+            },
+            {
+                "zh": "青椒肉丝",
+                "es": "Cerdo salteado con pimiento verde",
+                "price": 8.50
+            },
+            {
+                "zh": "川味小酥肉",
+                "es": "Tiras de cerdo crujiente estilo Sichuan",
+                "price": 7.50
+            },
+            {
+                "zh": "酸豆角炒肉末",
+                "es": "Cerdo salteado con judías verdes encurtidas",
+                "price": 7.50
+            },
+            {
+                "zh": "培根炒豌豆",
+                "es": "Bacon salteado con guisante",
+                "price": 7.50
+            }
+        ]
+    },
+    {
+        "slug": "drinks",
+        "name": {
+            "es": "Bebidas",
+            "zh": "饮料"
+        },
+        "items": [
+            {
+                "zh": "青岛啤酒",
+                "es": "Cerveza Tsingtao",
+                "price": 3.00
+            },
+            {
+                "zh": "汽水",
+                "es": "Refresco",
+                "price": 2.50
+            },
+            {
+                "zh": "椰汁",
+                "es": "Leche de coco",
+                "price": 3.00
+            },
+            {
+                "zh": "冰红茶",
+                "es": "Refresco de té rojo",
+                "price": 3.00
+            },
+            {
+                "zh": "冰绿茶",
+                "es": "Refresco de té verde",
+                "price": 3.00
+            },
+            {
+                "zh": "小水",
+                "es": "Agua pequeña",
+                "price": 1.50
+            },
+            {
+                "zh": "大水",
+                "es": "Agua grande",
+                "price": 3.00
+            }
+        ]
+    }
+]

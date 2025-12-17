@@ -1,0 +1,18 @@
+﻿
+> build
+> nuxt build
+
+[90mΓöé[39m
+[33mΓû▓[39m  Changing [36mNODE_ENV[39m from [36mdevelopment[39m to [36mproduction[39m, to avoid unintended behavior.
+[90mΓöî[39m  [36mBuilding Nuxt for production...[39m
+[90mΓöé[39m
+[34mΓùÅ[39m  [32mNuxt [1m4.2.2[22m[39m[90m (with [39m[90mNitro [1m2.12.9[22m[39m[90m, Vite [1m7.3.0[22m[39m[90m and Vue [1m3.5.25[22m[39m[90m)[39m
+[36mΓä╣[39m Nuxt Icon server bundle mode is set to [36mlocal[39m
+[90mΓöé[39m
+[34mΓùÅ[39m  Nitro preset: [36mnode-server[39m
+[36mΓä╣[39m Building client...
+[36mΓä╣[39m [36mvite v7.3.0 [32mbuilding client environment for production...[36m[39m
+[36mΓä╣[39m transforming...
+[36mΓä╣[39m [32mΓ£ô[39m 55 modules transformed.
+[90mΓöé[39m
+[31mΓûá[39m  Nuxt build error: Error: [31m[vite:load-fallback] Could not load C:/code/salala-web/i18n/locales/es.json (imported by virtual:nuxt:C%3A%2Fcode%2Fsalala-web%2Fnode_modules%2F.cache%2Fnuxt%2F.nuxt%2Fi18n-options.mjs): ENOENT: no such file or directory, open 'C:\code\salala-web\i18n\locales\es.json'[39m
